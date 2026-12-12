@@ -1,0 +1,2 @@
+CROCS / A TRIP DOWN MEMORY LANE
+Open index.html after extracting the entire ZIP. Keep assets, style.css and script.js beside it. No installation needed. To publish on GitHub Pages, upload all contents (not just index.html) to a new repository, then Settings > Pages > Deploy from a branch > main / root > Save. The website is not yet publicly hosted. The original PDF files are included unchanged; videos are browser-compatible copies.
